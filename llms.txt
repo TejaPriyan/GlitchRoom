@@ -1,0 +1,14 @@
+# GlitchRoom
+
+> Interactive psychological glitch puzzle and surreal atmospheric web experiment by Teja Priyan ("something is wrong with this website").
+
+## Live URLs
+- [Enter GlitchRoom](https://glitchroom.vercel.app/)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/GlitchRoom)
+
+## Highlights
+- Multi-stage surreal browser puzzle blending glitch art, atmospheric audio, and unexpected UI mechanics
+- Runs natively in modern desktop and mobile browsers with zero install
+
+## Author
+- Teja Priyan — [GitHub](https://github.com/TejaPriyan)
